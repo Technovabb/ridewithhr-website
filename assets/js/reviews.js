@@ -277,6 +277,8 @@
   if (ta && cfg.tripadvisorUrl) {
     const read = $("[data-tripadvisor-read]");
     read.href = cfg.tripadvisorUrl;
+    const write = $("[data-tripadvisor-write]");
+    if (write && cfg.tripadvisorReviewUrl) { write.href = cfg.tripadvisorReviewUrl; write.hidden = false; }
     ta.hidden = false;
     let src = null;
     try { src = cfg.tripadvisorWidget ? new URL(cfg.tripadvisorWidget) : null; } catch { src = null; }

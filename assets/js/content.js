@@ -43,10 +43,14 @@ window.RIDE_WITH_HR = {
     // The Happy Moments gallery (30 Oct 2026): photos the office adds in the back office, each with the
     // agreement of the people in it, shown once published. Empty = the gallery shows its empty state.
     gallery: "https://app.ridewithhr.com/api/public/gallery",
-    // Tripadvisor: the listing ("H&R Executive Chauffeur Services") was approved on 28 Oct 2026. Put its address here, and
-    // optionally the script address from Tripadvisor's "Review snippets" widget code (https://www.jscache.com/wejs?...).
-    // Add Tripadvisor to the privacy notice when the widget goes on.
-    tripadvisorUrl: "",
+    // Tripadvisor: the listing ("H&R Executive Chauffeur Services") was approved on 28 Oct 2026 and linked here on
+    // 22 Nov 2026 (Juwan: "Yes, add it", "and link the reviews as well"). Empty tripadvisorUrl hides the section.
+    // The same listing address is in every page's footer and in the structured data's sameAs.
+    // tripadvisorReviewUrl is the listing's own "Write a review" page. tripadvisorWidget is optional: the script
+    // address from Tripadvisor's "Review snippets" widget code (https://www.jscache.com/wejs?...); add Tripadvisor
+    // to the privacy notice when the widget goes on. Plain links load nothing from Tripadvisor.
+    tripadvisorUrl: "https://www.tripadvisor.com/Attraction_Review-g147263-d34760659-Reviews-H_R_Executive_Chauffeur_Services-Bridgetown_Saint_Michael_Parish_Barbados.html",
+    tripadvisorReviewUrl: "https://www.tripadvisor.com/UserReviewEdit-g147263-d34760659-H_R_Executive_Chauffeur_Services-Bridgetown_Saint_Michael_Parish_Barbados.html",
     tripadvisorWidget: "",
   },
   fleet: [

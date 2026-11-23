@@ -227,10 +227,10 @@ Google compares the profile with the website and its structured data (the JSON-L
 }]
 ```
 
-**When her correct social links are known** (Instagram's handle in earlier notes was wrong, and a TripAdvisor page needs to exist), add them to the same block:
+**Social links** are in the same block on every page (Instagram since 30 Oct 2026, the Tripadvisor listing since 22 Nov 2026):
 
 ```json
-"sameAs": ["https://www.instagram.com/HANDLE/", "https://www.tripadvisor.com/PAGE"]
+"sameAs": ["https://www.instagram.com/ridewithh.r/", "https://www.tripadvisor.com/Attraction_Review-g147263-d34760659-Reviews-H_R_Executive_Chauffeur_Services-Bridgetown_Saint_Michael_Parish_Barbados.html"]
 ```
 
 **Check after every change:** open each page's source or run the page through Google's Rich Results Test (search.google.com/test/rich-results) and confirm the name, phone and email match the profile.
@@ -272,6 +272,6 @@ Do not claim a "bridal car" or specific decorations in Post 4 until Renee confir
 | Hours she answers calls and WhatsApp (and holiday hours) | Renee | Profile, then the website structured data |
 | Hidden address for verification | Renee | Verification only; never published |
 | Real photos of her four vehicles, interiors and airport pick-ups | Renee | Section 7 |
-| Her correct Instagram handle, and a TripAdvisor page address | Renee / Juwan | `sameAs` links and footer |
+| ~~Her correct Instagram handle, and a TripAdvisor page address~~ Done: @ridewithh.r (30 Oct) and the Tripadvisor listing (22 Nov 2026) | Renee / Juwan | `sameAs` links and footer |
 | Languages spoken; women-owned attribute if she wants it | Renee | Section 6 |
 | Does she offer a decorated wedding car for the couple? | Renee | Wording of wedding transport and Post 4 |
