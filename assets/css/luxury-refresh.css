@@ -606,17 +606,23 @@ h2,h3 { text-wrap:balance; }
 }
 
 
-/* Final cohesive hero artwork treatment: one seamless scene for each breakpoint. */
+/* Final cohesive hero artwork treatment: one seamless scene for each breakpoint.
+   Since 26 Nov 2026 (Juwan: change the car photo at the top of the home page) the backdrop is the
+   BMW iX from the fleet, one of H&R's own models, instead of the sunset Mercedes scene: on wide screens
+   the car fills the right with its front, and the copy sits on the dark fade at the left; on phones and
+   tablets it sits below the buttons, above the services strip. */
 .hero-cinematic {
   display:grid;grid-template-columns:1fr;align-content:space-between;
   min-height:clamp(48rem,88vh,58rem);padding-top:clamp(4.8rem,8vh,7rem);
 }
 .hero-cinematic-backdrop {
   background-image:
-    linear-gradient(90deg,rgba(8,11,13,.96) 0%,rgba(10,13,15,.83) 31%,rgba(11,14,16,.48) 49%,rgba(12,14,15,.12) 74%,rgba(12,14,15,.08) 100%),
-    url("../images/hero/barbados-luxury-arrival-branded.webp");
-  background-position:center,center;
-  background-size:cover;
+    linear-gradient(90deg,rgba(8,11,13,.97) 0%,rgba(10,13,15,.9) 32%,rgba(11,14,16,.62) 48%,rgba(12,14,15,.22) 62%,rgba(12,14,15,0) 74%),
+    url("../images/fleet/bmw-ix.webp");
+  background-color:#171a1c;
+  background-position:center,right center;
+  background-repeat:no-repeat;
+  background-size:cover,cover;
 }
 .hero-cinematic::after {
   background:linear-gradient(180deg,rgba(8,11,13,.12) 42%,rgba(8,11,13,.68) 100%);
@@ -640,10 +646,21 @@ h2,h3 { text-wrap:balance; }
 @media (max-width:63.99rem) {
   .hero-cinematic-backdrop {
     background-image:
-      linear-gradient(180deg,rgba(8,11,13,.95) 0%,rgba(9,12,14,.84) 39%,rgba(10,13,15,.28) 64%,rgba(8,11,13,.72) 100%),
-      url("../images/hero/barbados-luxury-arrival-mobile-branded.webp");
-    background-position:center 58%;
-    background-size:cover;
+      linear-gradient(180deg,rgba(8,11,13,.98) 0%,rgba(8,11,13,.99) 66%,rgba(10,13,15,.6) 71%,rgba(10,13,15,.2) 76%,rgba(10,13,15,0) 82%,rgba(8,11,13,.3) 100%),
+      url("../images/fleet/bmw-ix.webp");
+    background-position:center,78% 94%;
+    background-size:cover,auto 30%;
+  }
+}
+@media (min-width:42rem) and (max-width:63.99rem) {
+  /* tablets: the copy is nearly full width, so the car sits low on the right and fades in from the left */
+  .hero-cinematic-backdrop {
+    background-image:
+      linear-gradient(180deg,rgba(8,11,13,.98) 0%,rgba(8,11,13,.99) 64%,rgba(10,13,15,.62) 69%,rgba(10,13,15,.22) 74%,rgba(10,13,15,0) 80%,rgba(8,11,13,.3) 100%),
+      linear-gradient(to left,rgba(8,11,13,0) 0,rgba(8,11,13,0) 330px,rgba(8,11,13,.97) 500px),
+      url("../images/fleet/bmw-ix.webp");
+    background-position:center,center,right 96%;
+    background-size:cover,cover,auto 34%;
   }
 }
 @media (max-width:41.99rem) {
