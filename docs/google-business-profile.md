@@ -129,13 +129,13 @@ Google offers different attributes for different categories, and they change. Ti
 |---|---|
 | Online appointments / appointment link | Yes: link to `https://ridewithhr.com/enquire` |
 | Payment: credit cards | Yes: the website says card |
-| Payment: cash | Yes: the website says cash |
+| Payment: cash | No: guests pay in full by card through a Fygaro link before the journey (Juwan, 8 Dec 2026). Untick it if it was ticked. |
 | Languages spoken | English: **TBC, Renee** (add others only if true) |
 | Identifies as women-owned | **TBC: Renee's choice** |
 | Wheelchair-accessible vehicle | **No, unless Renee confirms** a vehicle is |
 | Wi-Fi, child seats, extras | Only if Renee confirms. The terms say child seats are confirmed per request. |
 
-H&R doesn't take bank transfer (Renee, 5 Nov 2026), so don't add it anywhere on the profile.
+H&R doesn't take bank transfer (Renee, 5 Nov 2026) or cash (Juwan, 8 Dec 2026), so don't add either anywhere on the profile.
 
 ---
 
